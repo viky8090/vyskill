@@ -1,0 +1,4 @@
+interface:
+  display_name: "Preflight 32"
+  short_description: "Assess and improve an app with 32 practical checks"
+  default_prompt: "Use $preflight-32 to audit this app, prioritize release blockers, and show me how to verify each fix."
