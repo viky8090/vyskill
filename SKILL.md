@@ -1,10 +1,10 @@
 ---
-name: preflight-32
+name: vyskill
 license: MIT
 description: Audit, plan, implement, or verify production readiness for a web app, API, or service. Use for launch reviews, production hardening, or specific numbered checks from the 32-prompt checklist for performance, UX, security, scale, and reliability.
 ---
 
-# Preflight 32
+# Vyskill
 
 Work toward the user's release decision or requested fix. Preserve the original check numbers in [the 32 engineering prompts](references/checks.md). Read the relevant prompts before doing the work. A heading starts with three hash marks, a space, and the check number followed by a period. For a full review read all five groups, one at a time if needed.
 
